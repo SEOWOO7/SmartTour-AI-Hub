@@ -1,0 +1,8 @@
+{
+  "name": "即游",
+  "description": "本地路线智能规划系统。融合 POI 业务生态、地图式路线可视化，生成多约束差异化方案。支持路线替换推荐、路线动态精简、预约排队和低碳出行呼叫等商业化全链路体验。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
