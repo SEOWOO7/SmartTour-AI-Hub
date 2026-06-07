@@ -1,6 +1,6 @@
 # 🚲 即游 — 本地AI智能路线规划系统
 
-> **🚀 项目预览：[立即体验即游](https://ais-pre-7uwc73kip65h2jvkf3ihue-349441949011.asia-southeast1.run.app)**
+> **🚀 项目预览：[立即体验即游](https://ais-dev-7uwc73kip65h2jvkf3ihue-349441949011.asia-southeast1.run.app)**
 
 本方案针对本地非目的性随机出游与决策难、排队烦的痛点，依托全生命周期的 ExpressJS + React 真实低能耗架构，通过 AI 大语言模型打通了合作平台特惠、实时线上排号取号、低碳骑行计算。
 
